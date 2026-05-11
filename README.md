@@ -29,5 +29,7 @@ Além disso, considerando que os carregadores HCA G2 possuem integração entre 
     Priorizar energia solar;
     Otimizar horários de recarga (Dynamic Load Management).
 
-## 
+## Tecnologias Selecionadas
+Como opção de AI Chatbot selecionamos a OpenAI GPT API devido a sua modernidade, simplicidade e integrabilidade com a linguagem Python.
 
+Essas tecnologias juntas permitem o desenvolvimento de uma solução simples, inteligente, moderna e de fácil manutenção. A linguagem Python já tem diversas bibliotecas completas que permitem a interconectibilidade com recursos de IA e banco de dados.
