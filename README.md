@@ -19,6 +19,7 @@ O nosso chat bot vai fazer a gestão inteligente de demanda elétrica e gerar re
     “Meu carro terminou de carregar?”
     “Qual carregador está livre?”
     “Quanto vou pagar nesta recarga?”
+    
 Ajundo a melhorar e agilizar a experiência do usuário tanto na gestão quanto no uso dos carregadores.
 
 Além disso, considerando que os carregadores HCA G2 possuem integração entre si e diversos dispositivos de comunicação, a IA vai poder: 
