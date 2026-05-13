@@ -19,9 +19,9 @@ def extrair_texto_pdf(caminho_arquivo):
         return f"Erro ao ler {caminho_arquivo}: {e}"
 
 # Extraindo contexto dos documentos fornecidos para alimentar a IA
-contexto_desafio = extrair_texto_pdf('1CC - EV CHALLENGE GOODWE+FIAP 2026.pdf')
-contexto_tecnico = extrair_texto_pdf('GW_HCA-G2_Datasheet-PT.pdf')
-contexto_apresentacao = extrair_texto_pdf('Apresentação Challenge FIAP4+GoodWe 2026 (1).pdf')
+contexto_desafio = extrair_texto_pdf('documents\EV CHALLENGE GOODWE+FIAP 2026.pdf')
+contexto_tecnico = extrair_texto_pdf('documents\GW_HCA-G2_Datasheet-PT.pdf')
+contexto_apresentacao = extrair_texto_pdf('documents\Apresentação Challenge FIAP4+GoodWe 2026 (1).pdf')
 
 print("Contexto extraído com sucesso dos PDFs!")
 # ============================================================
